@@ -83,8 +83,8 @@ export const About = () => {
                 expertise développement pour mener les projets au succès.
               </p>
               <p>
-                Scrum Master certifié, je facilite la collaboration entre équipes,
-                priorise les fonctionnalités à forte valeur ajoutée et garantis
+                J'applique les principes Scrum au quotidien pour faciliter la collaboration 
+                entre équipes, prioriser les fonctionnalités à forte valeur ajoutée et garantir
                 la livraison continue de produits de qualité.
               </p>
               <p>

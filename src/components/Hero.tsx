@@ -43,7 +43,7 @@ export const Hero = () => {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-8"
           >
-            Scrum Master certifié et développeur passionné. Je pilote des projets digitaux
+            Chef de projet Agile et développeur passionné. Je pilote des projets digitaux
             de bout en bout, alliant vision produit et expertise technique.
           </motion.p>
 
