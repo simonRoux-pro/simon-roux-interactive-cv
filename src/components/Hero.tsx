@@ -34,7 +34,7 @@ export const Hero = () => {
             className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight"
           >
             Simon Roux
-            <span className="block text-gradient">Développeur Full Stack</span>
+            <span className="block text-gradient">Product Owner | Chef de Projet</span>
           </motion.h1>
 
           <motion.p
@@ -43,8 +43,8 @@ export const Hero = () => {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-8"
           >
-            Passionné par le développement logiciel et les architectures cloud modernes.
-            Je conçois des applications performantes, évolutives et élégantes.
+            Scrum Master certifié et développeur passionné. Je pilote des projets digitaux
+            de bout en bout, alliant vision produit et expertise technique.
           </motion.p>
 
           <motion.div
@@ -72,7 +72,16 @@ export const Hero = () => {
               target="_blank"
               rel="noopener noreferrer"
               className="p-3 rounded-full bg-secondary hover:bg-secondary/80 transition-colors"
-              aria-label="GitHub"
+              aria-label="GitHub Pro"
+            >
+              <Github className="h-5 w-5" />
+            </a>
+            <a
+              href="https://github.com/RouxSimon"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="p-3 rounded-full bg-secondary hover:bg-secondary/80 transition-colors"
+              aria-label="GitHub Perso"
             >
               <Github className="h-5 w-5" />
             </a>
