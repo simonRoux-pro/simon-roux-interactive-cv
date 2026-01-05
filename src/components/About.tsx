@@ -57,8 +57,8 @@ export const About = () => {
           </span>
           <h2 className="text-3xl md:text-4xl font-bold mb-4">Mon Parcours</h2>
           <p className="text-muted-foreground max-w-2xl mx-auto">
-            Développeur passionné avec plus de 7 ans d'expérience dans la création
-            d'applications web modernes et performantes.
+            Product Owner et Chef de Projet passionné, avec une solide expertise technique
+            et une approche Agile éprouvée.
           </p>
         </motion.div>
 
@@ -78,20 +78,19 @@ export const About = () => {
             </div>
             <div className="space-y-4 text-muted-foreground">
               <p>
-                Je suis Simon Roux, développeur Full Stack passionné par la création
-                de solutions logicielles innovantes. Mon approche combine rigueur
-                technique et créativité pour répondre aux défis les plus complexes.
+                Je suis Simon Roux, Product Owner et Chef de Projet avec une double casquette
+                technique. Mon approche combine vision produit, méthodologies Agile et
+                expertise développement pour mener les projets au succès.
               </p>
               <p>
-                Spécialisé dans les technologies cloud et les architectures modernes,
-                je m'efforce de créer des applications évolutives et maintenables.
-                J'accorde une importance particulière à la qualité du code et aux
-                bonnes pratiques de développement.
+                Scrum Master certifié, je facilite la collaboration entre équipes,
+                priorise les fonctionnalités à forte valeur ajoutée et garantis
+                la livraison continue de produits de qualité.
               </p>
               <p>
-                Curieux et toujours en veille technologique, j'aime explorer de
-                nouveaux outils et frameworks pour continuellement améliorer mes
-                compétences et apporter de la valeur aux projets sur lesquels je travaille.
+                Ma culture développeur me permet de comprendre les enjeux techniques,
+                d'arbitrer efficacement et de maintenir un dialogue constructif
+                avec les équipes de développement.
               </p>
             </div>
           </motion.div>

@@ -6,45 +6,45 @@ import { Button } from "@/components/ui/button";
 
 const projects = [
   {
-    title: "Application E-commerce",
-    description: "Plateforme e-commerce complète avec panier, paiement et gestion des commandes. Architecture microservices avec API REST.",
-    technologies: ["React", "Node.js", "PostgreSQL", "Stripe", "Docker"],
-    github: "https://github.com/simonRoux-pro",
+    title: "Vroom",
+    description: "Vaine Réécriture des Outils d'Offre à la Mobilité - Application de gestion de mobilité.",
+    technologies: ["TypeScript"],
+    github: "https://github.com/simonRoux-pro/vroom",
     demo: null,
   },
   {
-    title: "Dashboard Analytics",
-    description: "Tableau de bord interactif pour visualiser des données en temps réel avec graphiques dynamiques et exports.",
-    technologies: ["Vue.js", "Python", "FastAPI", "MongoDB", "Chart.js"],
-    github: "https://github.com/simonRoux-pro",
+    title: "Sainté Populaire",
+    description: "Site officiel de l'association Sainté Populaire.",
+    technologies: ["Svelte", "PHP"],
+    github: "https://github.com/simonRoux-pro/sainte_populaire",
     demo: null,
   },
   {
-    title: "API Cloud Native",
-    description: "API REST haute performance déployée sur GCP avec auto-scaling et monitoring intégré.",
-    technologies: ["Go", "GCP", "Kubernetes", "Redis", "Prometheus"],
-    github: "https://github.com/simonRoux-pro",
+    title: "DeepSeek Assistant",
+    description: "Création d'un assistant conversationnel basé sur DeepSeek.",
+    technologies: ["Python", "AI"],
+    github: "https://github.com/simonRoux-pro/deepseek_assistant",
     demo: null,
   },
   {
-    title: "Application Mobile",
-    description: "Application mobile cross-platform pour la gestion de tâches avec synchronisation cloud.",
-    technologies: ["React Native", "TypeScript", "Firebase", "Redux"],
-    github: "https://github.com/simonRoux-pro",
+    title: "CQRS-ES",
+    description: "Implémentation des patterns CQRS et Event Sourcing.",
+    technologies: ["TypeScript"],
+    github: "https://github.com/RouxSimon/cqrs-es",
     demo: null,
   },
   {
-    title: "Système de Chat",
-    description: "Application de messagerie temps réel avec WebSockets, rooms et notifications push.",
-    technologies: ["Node.js", "Socket.io", "React", "MongoDB", "Redis"],
-    github: "https://github.com/simonRoux-pro",
+    title: "RecoChess",
+    description: "Projet de reconnaissance d'échiquiers par vision par ordinateur.",
+    technologies: ["Python", "Computer Vision"],
+    github: "https://github.com/RouxSimon/RecoChess",
     demo: null,
   },
   {
-    title: "Outil DevOps",
-    description: "CLI et dashboard pour automatiser les déploiements et monitorer les infrastructures cloud.",
-    technologies: ["Python", "Docker", "Terraform", "AWS", "Grafana"],
-    github: "https://github.com/simonRoux-pro",
+    title: "BuildIt",
+    description: "Application pour construire d'autres applications.",
+    technologies: ["PHP"],
+    github: "https://github.com/RouxSimon/BuildIt",
     demo: null,
   },
 ];
@@ -154,17 +154,30 @@ export const Projects = () => {
           transition={{ duration: 0.6, delay: 0.5 }}
           className="text-center mt-12"
         >
-          <Button asChild variant="outline" size="lg">
-            <a
-              href="https://github.com/simonRoux-pro"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center gap-2"
-            >
-              <Github className="h-5 w-5" />
-              Voir tous mes projets sur GitHub
-            </a>
-          </Button>
+          <div className="flex flex-wrap justify-center gap-4">
+            <Button asChild variant="outline" size="lg">
+              <a
+                href="https://github.com/simonRoux-pro"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2"
+              >
+                <Github className="h-5 w-5" />
+                GitHub Pro
+              </a>
+            </Button>
+            <Button asChild variant="outline" size="lg">
+              <a
+                href="https://github.com/RouxSimon"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2"
+              >
+                <Github className="h-5 w-5" />
+                GitHub Perso
+              </a>
+            </Button>
+          </div>
         </motion.div>
       </div>
     </section>
