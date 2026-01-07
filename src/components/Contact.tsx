@@ -187,7 +187,7 @@ export const Contact = () => {
 
             <div className="space-y-4">
               <a
-                href="mailto:contact@simonroux.dev"
+                href="mailto:pro.simon.roux@gmail.com"
                 className="flex items-center gap-4 p-4 rounded-xl bg-card shadow-card hover:shadow-soft transition-shadow"
               >
                 <div className="p-3 rounded-lg bg-primary/10">
@@ -195,7 +195,7 @@ export const Contact = () => {
                 </div>
                 <div>
                   <p className="text-sm text-muted-foreground">Email</p>
-                  <p className="font-medium">contact@simonroux.dev</p>
+                  <p className="font-medium">pro.simon.roux@gmail.com</p>
                 </div>
               </a>
 
