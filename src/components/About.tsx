@@ -5,37 +5,43 @@ import { Briefcase, GraduationCap, Code2 } from "lucide-react";
 
 const experiences = [
   {
-    period: "2021 - Présent",
-    title: "Développeur Full Stack Senior",
-    company: "Entreprise Tech",
-    description: "Développement d'applications web et mobile avec React, Node.js et GCP. Architecture microservices et CI/CD.",
+    period: "2022 – Aujourd'hui",
+    title: "Chef de Projet IT",
+    company: "Groupe Casino",
+    description: "Coordination de projets IT en environnement agile. Animation des cérémonies Scrum. Développement d'applications avec Django, Python et Appian (pricing, promotion, etc.).",
   },
   {
-    period: "2019 - 2021",
-    title: "Développeur Backend",
-    company: "Startup Innovation",
-    description: "Conception d'APIs RESTful avec Python et FastAPI. Gestion de bases de données PostgreSQL et MongoDB.",
-  },
-  {
-    period: "2017 - 2019",
-    title: "Développeur Junior",
-    company: "Agence Digitale",
-    description: "Développement front-end avec JavaScript et React. Intégration de maquettes et optimisation des performances.",
+    period: "2017 – 2022",
+    title: "Alternant SI – Chargé de projets / Développement",
+    company: "Groupe Casino",
+    description: "Développement et gestion de l'ERP pour la branche franchise (PHP, JS). Création de modules complexes et formation d'alternants.",
   },
 ];
 
 const education = [
   {
-    period: "2015 - 2017",
-    title: "Master Informatique",
-    institution: "Université",
-    description: "Spécialisation en génie logiciel et systèmes distribués.",
+    period: "2020 – 2022",
+    title: "Manager de Projets Innovants",
+    institution: "WebTech Institute Lyon",
+    description: "Diplôme de manager de projets innovants.",
   },
   {
-    period: "2012 - 2015",
-    title: "Licence Informatique",
-    institution: "Université",
-    description: "Formation fondamentale en algorithmique et programmation.",
+    period: "2019 – 2020",
+    title: "Bachelor Concepteur Développeur d'Applications",
+    institution: "ESAIP École d'Ingénieurs",
+    description: "Formation en alternance (Casino).",
+  },
+  {
+    period: "2017 – 2019",
+    title: "Certifications Chargé de Projets Informatiques",
+    institution: "SAINT-LOUIS Crest",
+    description: "Assistant puis chargé de projets informatiques et réseaux, en alternance (Casino).",
+  },
+  {
+    period: "2015 – 2017",
+    title: "BTS Systèmes Numériques",
+    institution: "SAINT-LOUIS Crest",
+    description: "Option informatique et réseaux.",
   },
 ];
 
@@ -57,8 +63,8 @@ export const About = () => {
           </span>
           <h2 className="text-3xl md:text-4xl font-bold mb-4">Mon Parcours</h2>
           <p className="text-muted-foreground max-w-2xl mx-auto">
-            Product Owner et Chef de Projet passionné, avec une solide expertise technique
-            et une approche Agile éprouvée.
+            Chef de projet IT et Scrum Master avec une solide expertise en développement web
+            et gestion de projets techniques.
           </p>
         </motion.div>
 
@@ -78,19 +84,16 @@ export const About = () => {
             </div>
             <div className="space-y-4 text-muted-foreground">
               <p>
-                Je suis Simon Roux, Product Owner et Chef de Projet avec une double casquette
-                technique. Mon approche combine vision produit, méthodologies Agile et
-                expertise développement pour mener les projets au succès.
+                Je suis Simon Roux, Chef de projet informatique et Scrum Master avec une solide
+                expertise en développement web et gestion de projets techniques.
               </p>
               <p>
-                J'applique les principes Scrum au quotidien pour faciliter la collaboration 
-                entre équipes, prioriser les fonctionnalités à forte valeur ajoutée et garantir
-                la livraison continue de produits de qualité.
+                Expérimenté dans la mise en place de solutions sur mesure, j'accompagne les équipes
+                avec flexibilité et efficacité, en utilisant les méthodologies agiles (Scrum, Kanban).
               </p>
               <p>
-                Ma culture développeur me permet de comprendre les enjeux techniques,
-                d'arbitrer efficacement et de maintenir un dialogue constructif
-                avec les équipes de développement.
+                Basé à Saint-Étienne / Lyon, je coordonne des projets IT, anime les cérémonies Scrum
+                et développe des applications web avec des technologies comme Django, Python ou Appian.
               </p>
             </div>
           </motion.div>
