@@ -4,28 +4,28 @@ import { useRef } from "react";
 
 const skillCategories = [
   {
-    title: "Langages",
-    skills: ["Python", "PHP", "JavaScript", "HTML/CSS", "SQL", "Dart"],
+    title: "Product Ownership",
+    skills: ["Cadrage du besoin", "User stories", "Gestion de backlog", "Recette", "Priorisation"],
   },
   {
-    title: "Frameworks & Outils",
-    skills: ["Django", "Appian", "GitLab", "Git"],
-  },
-  {
-    title: "Base de données",
-    skills: ["PostgreSQL", "Teradata SQL", "MySQL"],
+    title: "Gestion de projet",
+    skills: ["Coordination d'équipes", "Pilotage de prestataires", "Accompagnement Agile", "Formation"],
   },
   {
     title: "Méthodologies",
-    skills: ["Scrum", "Kanban", "Méthodes Agiles"],
+    skills: ["Scrum", "Kanban", "Agile"],
   },
   {
-    title: "Gestion de Projet",
-    skills: ["Coordination d'équipes", "Animation Scrum", "Gestion de backlog", "Formation"],
+    title: "Low-code & Frameworks",
+    skills: ["Appian", "Django", "React", "Svelte"],
   },
   {
-    title: "Outils Projet",
-    skills: ["Jira", "Confluence", "Documentation technique"],
+    title: "Langages",
+    skills: ["Python", "TypeScript", "JavaScript", "PHP", "SQL", "Kotlin"],
+  },
+  {
+    title: "Données & Outils",
+    skills: ["PostgreSQL", "MySQL", "Git", "Jira", "Confluence", "Vercel"],
   },
 ];
 

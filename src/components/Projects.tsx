@@ -6,45 +6,45 @@ import { Button } from "@/components/ui/button";
 
 const projects = [
   {
-    title: "Vroom",
-    description: "Vaine Réécriture des Outils d'Offre à la Mobilité - Application de gestion de mobilité.",
-    technologies: ["TypeScript"],
-    github: "https://github.com/simonRoux-pro/vroom",
-    demo: null,
-  },
-  {
     title: "Sainté Populaire",
-    description: "Site du mouvement citoyen stéphanois Sainté Populaire : actualités, agenda, espace militant.",
-    technologies: ["Svelte", "PHP"],
+    description: "Site du mouvement citoyen stéphanois Sainté Populaire : actualités, agenda, lecteur PDF intégré et espace militant.",
+    technologies: ["Svelte", "Vercel"],
     github: "https://github.com/simonRoux-pro/sainte_populaire",
     demo: "https://saintepop.vercel.app",
   },
   {
-    title: "DeepSeek Assistant",
-    description: "Création d'un assistant conversationnel basé sur DeepSeek.",
-    technologies: ["Python", "AI"],
-    github: "https://github.com/simonRoux-pro/deepseek_assistant",
+    title: "myLLM",
+    description: "Assistant LLM personnel sur Android, utilisable hors ligne (llama.cpp, modèles GGUF), avec bascule vers des API distantes quand c'est utile. Aucune donnée ne quitte le téléphone.",
+    technologies: ["Kotlin", "Android", "llama.cpp", "IA"],
+    github: "https://github.com/simonRoux-pro/my_LLM",
     demo: null,
   },
   {
-    title: "CQRS-ES",
-    description: "Implémentation des patterns CQRS et Event Sourcing.",
+    title: "Parcours de Lecture",
+    description: "Génère sur un thème un parcours ordonné d'au moins 10 textes, du plus accessible au plus exigeant, avec un lecteur intégré et des résumés progressifs.",
+    technologies: ["React", "Gemini", "Vercel"],
+    github: "https://github.com/simonRoux-pro/BugOdex",
+    demo: null,
+  },
+  {
+    title: "Maker",
+    description: "Assistant pour suivre un projet personnel dans la durée : parcours en étapes, carnet de contacts, rappels réguliers. Données stockées en local.",
+    technologies: ["React Native", "Expo", "TypeScript"],
+    github: "https://github.com/simonRoux-pro/Maker",
+    demo: null,
+  },
+  {
+    title: "LoL Stats",
+    description: "Récupération et tableau de bord des statistiques de champions League of Legends, avec filtres par saison.",
+    technologies: ["Python", "HTML/JS"],
+    github: "https://github.com/simonRoux-pro/lol-stats",
+    demo: "https://lol-stats-blush.vercel.app",
+  },
+  {
+    title: "Vroom",
+    description: "Vaine Réécriture des Outils d'Offre à la Mobilité : application de gestion de mobilité.",
     technologies: ["TypeScript"],
-    github: "https://github.com/RouxSimon/cqrs-es",
-    demo: null,
-  },
-  {
-    title: "RecoChess",
-    description: "Projet de reconnaissance d'échiquiers par vision par ordinateur.",
-    technologies: ["Python", "Computer Vision"],
-    github: "https://github.com/RouxSimon/RecoChess",
-    demo: null,
-  },
-  {
-    title: "BuildIt",
-    description: "Application pour construire d'autres applications.",
-    technologies: ["PHP"],
-    github: "https://github.com/RouxSimon/BuildIt",
+    github: "https://github.com/simonRoux-pro/vroom",
     demo: null,
   },
 ];
@@ -82,8 +82,7 @@ export const Projects = () => {
           </span>
           <h2 className="text-3xl md:text-4xl font-bold mb-4">Mes Projets</h2>
           <p className="text-muted-foreground max-w-2xl mx-auto">
-            Une sélection de projets qui illustrent ma capacité à créer des solutions
-            techniques complètes et innovantes.
+            Des projets personnels récents, du site associatif à l'assistant IA sur mobile.
           </p>
         </motion.div>
 

@@ -69,8 +69,7 @@ export const About = () => {
           </span>
           <h2 className="text-3xl md:text-4xl font-bold mb-4">Mon Parcours</h2>
           <p className="text-muted-foreground max-w-2xl mx-auto">
-            Chef de projet IT et Scrum Master avec une solide expertise en développement web
-            et gestion de projets techniques.
+            Product Owner et chef de projet IT, passé par le développement avant le pilotage.
           </p>
         </motion.div>
 
@@ -90,8 +89,8 @@ export const About = () => {
             </div>
             <div className="space-y-4 text-muted-foreground">
               <p>
-                Je suis Simon Roux, Chef de projet informatique et Scrum Master avec une solide
-                expertise en développement web et gestion de projets techniques.
+                Je suis Simon Roux, Product Owner et chef de projet IT. J'ai commencé par le
+                développement, ce qui m'aide à faire le lien entre le métier et les équipes techniques.
               </p>
               <p>
                 Expérimenté dans la mise en place de solutions sur mesure, j'accompagne les équipes

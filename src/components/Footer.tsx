@@ -13,7 +13,7 @@ export const Footer = () => {
 
           <div className="flex items-center gap-6">
             <a
-              href="mailto:contact@simonroux.dev"
+              href="mailto:pro.simon.roux@gmail.com"
               className="text-muted-foreground hover:text-foreground transition-colors"
               aria-label="Email"
             >
