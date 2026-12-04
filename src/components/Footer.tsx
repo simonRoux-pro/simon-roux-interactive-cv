@@ -1,4 +1,4 @@
-import { Github, Linkedin, Mail, Heart } from "lucide-react";
+import { Github, Linkedin, Mail } from "lucide-react";
 
 export const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -7,9 +7,8 @@ export const Footer = () => {
     <footer className="py-12 border-t border-border">
       <div className="container mx-auto px-6">
         <div className="flex flex-col md:flex-row items-center justify-between gap-6">
-          <div className="flex items-center gap-2 text-muted-foreground">
-            <span>© {currentYear} Simon Roux. Fait avec</span>
-            <Heart className="h-4 w-4 text-primary fill-primary" />
+          <div className="text-muted-foreground">
+            <span>© {currentYear} Simon Roux</span>
           </div>
 
           <div className="flex items-center gap-6">
@@ -25,7 +24,16 @@ export const Footer = () => {
               target="_blank"
               rel="noopener noreferrer"
               className="text-muted-foreground hover:text-foreground transition-colors"
-              aria-label="GitHub"
+              aria-label="GitHub Pro"
+            >
+              <Github className="h-5 w-5" />
+            </a>
+            <a
+              href="https://github.com/RouxSimon"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-muted-foreground hover:text-foreground transition-colors"
+              aria-label="GitHub Perso"
             >
               <Github className="h-5 w-5" />
             </a>

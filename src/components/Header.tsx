@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { Logo } from "@/components/Logo";
 
 const navLinks = [
   { href: "#accueil", label: "Accueil" },
@@ -36,10 +37,10 @@ export const Header = () => {
         <div className="flex items-center justify-between">
           <motion.a
             href="#accueil"
-            className="text-xl font-bold text-gradient"
+            className="flex items-center"
             whileHover={{ scale: 1.05 }}
           >
-            SR
+            <Logo size={36} />
           </motion.a>
 
           {/* Desktop Navigation */}

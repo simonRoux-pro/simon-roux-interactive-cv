@@ -25,7 +25,7 @@ const skillCategories = [
   },
   {
     title: "Outils Projet",
-    skills: ["Jira", "Confluence", "Trello", "Documentation technique"],
+    skills: ["Jira", "Confluence", "Documentation technique"],
   },
 ];
 

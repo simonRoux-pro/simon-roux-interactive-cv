@@ -42,8 +42,20 @@ export const Contact = () => {
     try {
       const validatedData = contactSchema.parse(formData);
       
-      // Simulate form submission
-      await new Promise((resolve) => setTimeout(resolve, 1000));
+      // Send form data to API
+      const response = await fetch("/api/contact", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(validatedData),
+      });
+
+      const result = await response.json();
+
+      if (!response.ok) {
+        throw new Error(result.error || "Erreur lors de l'envoi");
+      }
       
       toast({
         title: "Message envoyé !",
@@ -63,7 +75,7 @@ export const Contact = () => {
       } else {
         toast({
           title: "Erreur",
-          description: "Une erreur est survenue. Veuillez réessayer.",
+          description: error instanceof Error ? error.message : "Une erreur est survenue. Veuillez réessayer.",
           variant: "destructive",
         });
       }
