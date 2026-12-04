@@ -14,10 +14,10 @@ const projects = [
   },
   {
     title: "Sainté Populaire",
-    description: "Site officiel de l'association Sainté Populaire.",
+    description: "Site du mouvement citoyen stéphanois Sainté Populaire : actualités, agenda, espace militant.",
     technologies: ["Svelte", "PHP"],
     github: "https://github.com/simonRoux-pro/sainte_populaire",
-    demo: null,
+    demo: "https://saintepop.vercel.app",
   },
   {
     title: "DeepSeek Assistant",

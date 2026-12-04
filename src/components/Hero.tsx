@@ -24,7 +24,7 @@ export const Hero = () => {
             className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight"
           >
             Simon Roux
-            <span className="block text-gradient">Scrum Master & Développeur</span>
+            <span className="block text-gradient">Product Owner & Chef de projet</span>
           </motion.h1>
 
           <motion.p
@@ -33,7 +33,7 @@ export const Hero = () => {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-8"
           >
-            Chef de projet IT et Scrum Master avec une solide expertise en développement web.
+            Product Owner et chef de projet IT, avec un parcours de développeur.
             J'accompagne les équipes avec flexibilité et efficacité, en utilisant les méthodologies agiles.
           </motion.p>
 

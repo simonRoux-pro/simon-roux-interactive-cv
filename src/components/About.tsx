@@ -5,40 +5,46 @@ import { Briefcase, GraduationCap, Code2 } from "lucide-react";
 
 const experiences = [
   {
-    period: "2022 – Aujourd'hui",
-    title: "Chef de Projet IT",
-    company: "Groupe Casino",
-    description: "Coordination de projets IT en environnement agile. Animation des cérémonies Scrum. Développement d'applications avec Django, Python et Appian (pricing, promotion, etc.).",
+    period: "2026 - Aujourd'hui",
+    title: "Product Owner / Chef de projet Appian",
+    company: "GutiLab Consulting, mission Ministère des Armées",
+    description: "Pilotage d'une application de gestion des besoins d'infrastructure et d'installations réseau (environ 5 000 utilisateurs) et d'une application de déclaration et suivi d'incidents. Recette, accompagnement de l'équipe en méthodologie Agile, cadrage de nouveaux besoins.",
   },
   {
-    period: "2017 – 2022",
-    title: "Alternant SI – Chargé de projets / Développement",
+    period: "2022 - 2026",
+    title: "Chef de projet IT / Développeur full-stack",
     company: "Groupe Casino",
-    description: "Développement et gestion de l'ERP pour la branche franchise (PHP, JS). Création de modules complexes et formation d'alternants.",
+    description: "Coordination de projets IT en environnement Agile et de prestataires. Application Appian de gestion des opérations promotionnelles, outils internes en Python / Django et Appian (pricing, tableaux de bord), déploiement magasins.",
+  },
+  {
+    period: "2017 - 2022",
+    title: "Alternant SI, chargé de projets / développement",
+    company: "Groupe Casino",
+    description: "Développement de l'ERP de la branche franchise (PHP, JS, plus de 50 utilisateurs), création de modules ERP et d'une application mobile pour les visites magasins des commerciaux.",
   },
 ];
 
 const education = [
   {
-    period: "2020 – 2022",
+    period: "2020 - 2022",
     title: "Manager de Projets Innovants",
     institution: "WebTech Institute Lyon",
     description: "Diplôme de manager de projets innovants.",
   },
   {
-    period: "2019 – 2020",
+    period: "2019 - 2020",
     title: "Bachelor Concepteur Développeur d'Applications",
     institution: "ESAIP École d'Ingénieurs",
     description: "Formation en alternance (Casino).",
   },
   {
-    period: "2017 – 2019",
+    period: "2017 - 2019",
     title: "Certifications Chargé de Projets Informatiques",
     institution: "SAINT-LOUIS Crest",
     description: "Assistant puis chargé de projets informatiques et réseaux, en alternance (Casino).",
   },
   {
-    period: "2015 – 2017",
+    period: "2015 - 2017",
     title: "BTS Systèmes Numériques",
     institution: "SAINT-LOUIS Crest",
     description: "Option informatique et réseaux.",
@@ -92,8 +98,8 @@ export const About = () => {
                 avec flexibilité et efficacité, en utilisant les méthodologies agiles (Scrum, Kanban).
               </p>
               <p>
-                Basé à Saint-Étienne / Lyon, je coordonne des projets IT, anime les cérémonies Scrum
-                et développe des applications web avec des technologies comme Django, Python ou Appian.
+                Basé à Saint-Étienne / Lyon, je pilote aujourd'hui des applications Appian en tant que
+                Product Owner, après près de neuf ans chez Groupe Casino entre développement et gestion de projet.
               </p>
             </div>
           </motion.div>
