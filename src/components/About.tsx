@@ -7,8 +7,8 @@ const experiences = [
   {
     period: "2026 - Aujourd'hui",
     title: "Product Owner / Chef de projet Appian",
-    company: "GutiLab Consulting, mission Ministère des Armées",
-    description: "Pilotage d'une application de gestion des besoins d'infrastructure et d'installations réseau (environ 5 000 utilisateurs) et d'une application de déclaration et suivi d'incidents. Recette, accompagnement de l'équipe en méthodologie Agile, cadrage de nouveaux besoins.",
+    company: "Mission en prestation pour le Ministère des Armées",
+    description: "Pilotage de plusieurs applications métier en parallèle, dont une utilisée par plusieurs milliers de personnes. Cadrage des nouveaux besoins, priorisation du backlog, recette et mises en production, accompagnement de l'équipe en méthode Agile.",
   },
   {
     period: "2022 - 2026",
