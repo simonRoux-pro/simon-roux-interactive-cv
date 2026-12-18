@@ -29,8 +29,8 @@ const passions: Passion[] = [
     description:
       "Fan de la saga, je me suis fait un guide interactif de toutes les séries et de tous les films : une frise par ère, des fiches filtrables avec les notes des critiques, un suivi de ce que j'ai vu et un bouton « Que regarder ce soir ? ».",
     tags: ["Prototype", "IA générative", "UX"],
-    demo: null,
-    github: null,
+    demo: "https://simonroux-pro.github.io/star-wars-guide/",
+    github: "https://github.com/simonRoux-pro/star-wars-guide",
   },
 ];
 
