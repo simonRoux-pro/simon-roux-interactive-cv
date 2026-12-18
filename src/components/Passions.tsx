@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
-import { ExternalLink, Github, Gamepad2 } from "lucide-react";
+import { ExternalLink, Github, Gamepad2, Clapperboard } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 
 type Passion = {
@@ -22,6 +22,15 @@ const passions: Passion[] = [
     tags: ["Python", "Data", "Dataviz"],
     demo: "https://lol-stats-blush.vercel.app",
     github: "https://github.com/simonRoux-pro/lol-stats",
+  },
+  {
+    title: "Star Wars",
+    icon: Clapperboard,
+    description:
+      "Fan de la saga, je me suis fait un guide interactif de toutes les séries et de tous les films : une frise par ère, des fiches filtrables avec les notes des critiques, un suivi de ce que j'ai vu et un bouton « Que regarder ce soir ? ».",
+    tags: ["Prototype", "IA générative", "UX"],
+    demo: null,
+    github: null,
   },
 ];
 
